@@ -1,0 +1,19 @@
+# CMake build output
+build/
+cmake-build-*/
+
+# macOS files
+.DS_Store
+
+# Compiled object files and executables
+*.o
+*.a
+*.so
+*.dylib
+*.out
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
