@@ -5,7 +5,6 @@
 /// @brief Implements the IceWolf class and its combat abilities.
 /// @author Jayden Ferreira
 ////////////////////////////////////////////////////////////
-
 #include "iceWolf.h"
 #include <iostream>
 
