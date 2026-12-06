@@ -13,7 +13,6 @@ add_executable(CreatureClash
     src/phoenix.cpp
     src/dragon.cpp
     src/golem.cpp
-
 )
 
 target_include_directories(CreatureClash PRIVATE include)

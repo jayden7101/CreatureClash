@@ -1,8 +1,9 @@
 
 ////////////////////////////////////////////////////////////
 /// Creature Clash
-/// creature.h
-/// Jayden Ferreira
+/// @file creature.h
+/// @brief Declares the Creature class.
+/// @author Jayden Ferreira
 ////////////////////////////////////////////////////////////
 
 #ifndef CREATURE_H
@@ -118,7 +119,7 @@ public:
      * @brief Retrieves the creature's name.
      * @return The creature's name.
      */
-    std::string getName() const;
+     std::string getName() const;
 
     /**
      * @brief Retrieves the creature's current health.
