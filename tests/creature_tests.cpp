@@ -22,3 +22,21 @@
 
     EXPECT_EQ(dragon.getHealth(), 115);
 }
+
+TEST(CreatureHealthTests, NoExceedMaxHealth) {
+     Dragon dragon;
+
+     dragon.takeDamage(20);
+     dragon.restoreHealth(50);
+
+     EXPECT_EQ(dragon.getHealth(), dragon.getMaxHealth());
+ }
+
+TEST(CreatureHealthTests, CannotRestoreNegativeHealth) {
+     Dragon dragon;
+
+     dragon.takeDamage(20);
+     dragon.restoreHealth(-10);
+
+     EXPECT_EQ(dragon.getHealth(), 105);
+ }
